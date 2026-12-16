@@ -1,0 +1,13 @@
+[package]
+name = "biorhythm"
+version = "0.1.0"
+edition = "2024"
+description = "Biorhythm calculator - physical, emotional, and intellectual cycles"
+license = "MIT"
+
+[[bin]]
+name = "biorhythm"
+path = "src/main.rs"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
